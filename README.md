@@ -1,25 +1,23 @@
 # 世界——与你同行的地方
 
-Minecraft 1.21.1 ｜ NeoForge 21.1.268 ｜ **295 个模组** ｜ **正式版 2.1.2**
+Minecraft 1.21.1 ｜ NeoForge 21.1.268 ｜ **295 个模组** ｜ **正式版 2.1.3**
 
-## 当前正式版：2.1.2（2026-12-20）
-
-[↓ 打开 Release v2.1.2](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/v2.1.2)
+## 当前正式版：2.1.3（2026-12-21）
+[→ 打开 Release v2.1.3](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/v2.1.3)
 
 | 文件（Release 附件） | 说明 |
 |---|---|
-| `gt-hardcore-public-new-2.1.2.mrpack` | 公开版整合包，Modrinth 格式（推荐用 PCL2 / HMCL / Prism Launcher / Modrinth App 导入） |
-| `gt-hardcore-public-new-2.1.2.zip` | 同内容的普通压缩包（解压到 `versions/` 下使用） |
-| `gt-hardcore-lang-2.1.2.zip` | 语言包单独分发件（与包内同一份，已默认启用，一般不用手动装） |
+| `gt-hardcore-public-new-2.1.3.mrpack` | 公开版整合包，Modrinth 格式（推荐用 PCL2 / HMCL / Prism Launcher / Modrinth App 导入） |
+| `gt-hardcore-public-new-2.1.3.zip` | 同内容的普通压缩包（解压到 `versions/` 下使用） |
+| `gt-hardcore-lang-2.1.3.zip` | 语言包单独分发件（与包内同一份，已默认启用，一般不用手动装） |
 
 [汉化包](https://github.com/nanming2026-ui/shijie-tongxing-public/releases/tag/%E6%B1%89%E5%8C%96)
 
 **这一版改了什么**
 
-- **修掉两个失效的下载地址**：Bobby ReNeoForged 与 SSRD 在索引里的版本号被作者删除，同一份文件（哈希、大小完全一致）重新挂到了新版本号下 —— 本版只改下载地址，模组内容没变。全索引 272 条地址已逐条检查，全部可访问。
-- **forgified-fabric-api 的哈希提示是网络问题**：它的地址、大小、哈希都和 Modrinth 一致；若提示「下载的文件不是整合包要求的」，是文件没下完整，用「浏览器下载」或重试即可。
-- 承接 2.1.1：已移除 `fastasyncworldsave`，自动保存不再崩溃。
-- 承接 2.1.0 / 2.0.5 / 2.0.4：电网脚本默认关闭、玩家布娃娃关闭（生物与怪物保留）、死亡后由 Corpse 保留尸体与全部物品、独立 Power Grid 模组已移除。
+- **修正两条索引哈希**：`forgified-fabric-api` 的 sha512 之前写错、`sodium 0.8.13` 缺 sha512。启动器报「下载的文件不是整合包要求的」多数就是 sha512 对不上，现在已与 Modrinth 官方一致。
+- 全索引 272 条：263 条来自 Modrinth 的全部核对通过（版本、哈希、大小）；另外 9 条来自 CurseForge / FTB maven，地址全部可达。
+- 承接 2.1.2：修好 Bobby / SSRD 两个失效的下载地址；承接 2.1.1：已移除 `fastasyncworldsave`，自动保存不再崩溃；承接 2.1.0 / 2.0.5 / 2.0.4：电网脚本默认关闭、玩家布娃娃关闭（生物与怪物保留）、死亡后用 Corpse 保留尸体与全部物品、独立 Power Grid 模组已移除。
 
 **怎么装**
 
